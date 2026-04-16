@@ -1,18 +1,174 @@
-<doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="es">
 <head>
-<title>El tabajo virtual colaborativo</title>
-</head>>
+    <meta charset="UTF-8">
+    <title>Reporte: Colaboración Virtual 2024</title>
+    <style>
+       
+        body {
+            font-family: 'Times New Roman', serif;
+            background: #ececec;
+            color: #222;
+            margin: 0;
+            padding: 50px 15px;
+            line-height: 1.75;
+        }
+
+        #documento-final {
+            background: #fff;
+            max-width: 820px; 
+            margin: 0 auto;
+            padding: 70px 60px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            border: 1px solid #d1d1d1;
+        }
+
+      
+        .search-box {
+            float: right;
+            margin-bottom: 20px;
+        }
+
+        .search-box input {
+            border: 1px solid #bbb;
+            padding: 6px 12px;
+            font-size: 13px;
+            border-radius: 3px;
+        }
+
+        h1 {
+            font-size: 26pt;
+            text-align: center;
+            margin-bottom: 40px;
+            line-height: 1.1;
+        }
+
+        h2 {
+            font-size: 19pt;
+            border-bottom: 1px solid #444;
+            padding-bottom: 5px;
+            margin-top: 45px;
+        }
+
+        h3 {
+            font-size: 15pt;
+            font-weight: 600;
+            margin-top: 25px;
+        }
+
+        .box-img {
+            margin: 35px 0;
+            text-align: center;
+        }
+
+        .box-img img {
+            width: 100%;
+            height: auto;
+            filter: grayscale(10%); 
+        }
+
+        .caption-apa {
+            font-size: 13px;
+            text-align: left;
+            display: block;
+            margin-top: 12px;
+            line-height: 1.4;
+        }
+
+
+        .lista-recursos {
+            margin: 25px 0 25px 30px;
+            list-style-type: square;
+        }
+
+      
+        .pie-pagina {
+            margin-top: 80px;
+            border-top: 0.5px solid #666;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #444;
+        }
+
+        p { margin-bottom: 1.2em; text-align: justify; }
+
+      
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+    </style>
+</head>
 <body>
-<h1>Que es el tabajo virtual colaborativo </h1>
-<p>El trabajo virtual colaborativo es una metodología donde un grupo de personas utiliza herramientas digitales para interactuar, cooperar y alcanzar metas comunes sin importar su ubicación geográfica. A diferencia del simple trabajo individual a distancia, este modelo se basa en la construcción colectiva, donde las responsabilidades y el liderazgo son compartidos entre todos los integrantes.</p>
-<h2>Que lo define</h2>
-<p>
-Interdependencia positiva: El éxito del proyecto depende de que cada miembro aporte sus ideas, conocimientos y experiencias de forma activa.
-Uso de TICs: Se apoya en tecnologías de la información para compartir, editar y gestionar archivos de manera simultánea en la nube.
-Comunicación constante: Utiliza canales tanto sincrónicos (videollamadas en tiempo real) como asincrónicos (foros, correos o comentarios en documentos).
-Planificación flexible: Requiere organizar roles, calendarios y tareas digitales que todos los miembros puedan consultar y actualizar.</p>
-<h3>Como funciona </h3>
-<p>diferencia del trabajo remoto tradicional (donde cada uno hace lo suyo y luego lo envía), el colaborativo se basa en la sincronía y transparencia. Todos ven el avance de todos en tiempo real. Se apoya en la "nube" para que no existan versiones viejas de un archivo; el documento en el que trabajas es siempre la versión final.</p>
-<h4>cuales son los benficios<h4>
-  <p> 
+
+<div id="documento-final" class="clearfix">
+    
+    <div class="search-box">
+        <input type="search" placeholder="Filtrar contenido...">
+    </div>
+
+    <header>
+        <h1>Trabajo Virtual Colaborativo en la Era Digital</h1>
+        <p style="text-align: center; margin-top: -20px; color: #555;">
+            <i>Guía práctica para la implementación de equipos remotos</i>
+        </p>
+    </header>
+
+    <div class="box-img">
+        <img src="https://unsplash.com" alt="Work team">
+        <span class="caption-apa">
+            <b>Figura 1.</b> <i>Sincronización de tareas en entornos distribuidos.</i> 
+            Obtenido de Unsplash (2022).
+        </span>
+    </div>
+
+    <section>
+        <h2>1. Marco Conceptual</h2>
+        <p>
+            Entendemos el trabajo colaborativo virtual no solo como el uso de software, sino como un cambio de paradigma en la cultura organizacional. La mediación de las TIC permite que la distancia física deje de ser una barrera para la productividad colectiva.
+        </p>
+    </section>
+
+    <section>
+        <h2>2. Ejes del Éxito Remoto</h2>
+        <h3>Comunicación y Claridad</h3>
+        <p>
+            Uno de los mayores retos es compensar la falta de presencialidad. La clave está en documentar los procesos y evitar la "reunionitis" mediante el uso de canales asíncronos bien gestionados.
+        </p>
+
+        <div class="box-img">
+            <img src="https://unsplash.com" alt="Dashboard">
+            <span class="caption-apa">
+                <b>Figura 2.</b> <i>Gestión visual de proyectos mediante metodologías ágiles.</i> 
+                Archivo propio del autor (2024).
+            </span>
+        </div>
+
+        <h3>Gestión por Objetivos</h3>
+        <p>
+            Es imperativo abandonar el control por horario. Implementar frameworks como los OKR (Objectives and Key Results) permite que el colaborador se enfoque en lo que realmente aporta valor al equipo.
+        </p>
+    </section>
+
+    <section>
+        <h2>3. Stack Tecnológico Sugerido</h2>
+        <ul class="lista-recursos">
+            <li><strong>Gestión:</strong> Notion, Jira o Monday para el seguimiento de hitos.</li>
+            <li><strong>Archivos:</strong> Nube compartida (Drive/OneDrive) con estructura de carpetas lógica.</li>
+            <li><strong>Social:</strong> Slack para reducir el ruido en el correo electrónico.</li>
+        </ul>
+    </section>
+
+    <footer class="pie-pagina">
+        <p><strong>Referencias y Notas:</strong></p>
+        <p>
+            1. Normativa APA 7 aplicada para citas y figuras.<br>
+            2. Revisión técnica actualizada a mayo de 2024.
+        </p>
+    </footer>
+</div>
+
+</body>
+</html>
+
